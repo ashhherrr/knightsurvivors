@@ -1,0 +1,8 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+assets/_archive/
+.tmp_*/
+*.uid
+*.import

@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/dialogue_box.gd" id="1"]
+
+[node name="DialogueBox" type="Control"]
+visible = false
+custom_minimum_size = Vector2(128, 64)
+size = Vector2(128, 64)
+mouse_filter = 2
+script = ExtResource("1")
+
+[node name="Background" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture_filter = 1
+
+[node name="Portrait" type="TextureRect" parent="."]
+offset_left = 89.0
+offset_top = 21.0
+offset_right = 111.0
+offset_bottom = 43.0
+texture_filter = 1
+stretch_mode = 5
+
+[node name="Text" type="RichTextLabel" parent="."]
+offset_left = 12.0
+offset_top = 14.0
+offset_right = 86.0
+offset_bottom = 44.0
+bbcode_enabled = false
+fit_content = false
+scroll_active = false
+autowrap_mode = 3
+
+[node name="Choices" type="VBoxContainer" parent="."]
+visible = false
+offset_left = 12.0
+offset_top = 46.0
+offset_right = 86.0
+offset_bottom = 62.0
+theme_override_constants/separation = 0
+
+[node name="ContinueHint" type="Label" parent="."]
+offset_left = 100.0
+offset_top = 46.0
+offset_right = 124.0
+offset_bottom = 60.0
+theme_override_font_sizes/font_size = 10
+text = "[E]"

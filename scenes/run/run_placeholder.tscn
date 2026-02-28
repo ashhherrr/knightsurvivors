@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/run/run_placeholder.gd" id="1"]
+
+[node name="root" type="Node2D"]
+script = ExtResource("1")
+
+[node name="UILayer" type="CanvasLayer" parent="."]
+
+[node name="Label" type="Label" parent="UILayer"]
+offset_left = 24.0
+offset_top = 24.0
+text = "Run scene coming soon.\\nPress ESC/E to return to campfire."
